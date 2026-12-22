@@ -1,0 +1,19 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="./axis.svg"><title>Числа, функции и последовательности · Аксиома</title>
+<style>*{box-sizing:border-box}body{margin:0;background:#E0E0E0;display:grid;place-items:center;height:100dvh;overflow:hidden}main{position:relative;border-radius:14px;overflow:hidden;box-shadow:0 20px 56px -18px #17192045,0 4px 12px #1719200e;background:#f8f8f6}iframe{position:absolute;top:0;left:0;width:1512px;height:945px;border:none;transform-origin:top left}@media print{body{display:block;background:white}main{box-shadow:none}} </style>
+<main><iframe data-page="./book-sequence.html" title="Числа, функции и последовательности · Аксиома" width="1512" height="945"></iframe></main>
+<script>
+const box=document.querySelector('main'),frame=document.querySelector('iframe')
+function fit(){
+const padding=Math.min(42,innerWidth*.028,innerHeight*.04),ratio=Math.min((innerWidth-2*padding)/1512,(innerHeight-2*padding)/945,1)
+box.style.width=(1512*ratio)+'px';box.style.height=(945*ratio)+'px';frame.style.transform='scale('+ratio+')'
+}
+fit();window.addEventListener('resize',fit)
+const hash=location.hash==='#sections'?'#program':location.hash
+frame.src=frame.dataset.page+hash
+frame.onload=()=>frame.focus({preventScroll:true})
+window.addEventListener('hashchange',()=>{
+ const child=frame.contentWindow, next=location.hash==='#sections'?'#program':location.hash
+ if(next!==child.location.hash) child.location.replace(frame.dataset.page+next)
+})
+window.addEventListener("wheel",e=>{frame.contentWindow.scrollBy(0,e.deltaY)},{passive:true})
+</script></html>
