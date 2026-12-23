@@ -1,6 +1,13 @@
 *{box-sizing:border-box}
 :root{--blue:#214bff;--paper:#f8f8f6;--ink:#151518;--muted:#52545c;--line:#1515182e;--serif:Georgia,'Times New Roman',serif;--copy:22px;scrollbar-width:none;font-family:Manrope,Arial,sans-serif;background:var(--paper);color:var(--ink);font-weight:550;letter-spacing:-.03em;font-size:20px}
-::-webkit-scrollbar{display:none}
+html::-webkit-scrollbar{display:none}
+summary:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
+#search-results a,.chapter,.question summary{scroll-margin-block:125px 24px}
+#main:focus,.panel:focus,.part:focus,.answers-header:focus{outline:none}
+.reading :is(p,li,.statement,.proof,h4,h5){overflow-wrap:anywhere}
+.reading .katex{overflow-wrap:normal}
+.toc a:focus-visible{outline-offset:-2px}
+@media screen{.katex-display::-webkit-scrollbar{height:6px}.katex-display::-webkit-scrollbar-thumb{border-radius:8px;background:#a5b7d5}}
 [hidden]{display:none!important}
 body,h1,h2,h3,h4,h5,p,figure,ul,ol{margin:0}
 body{padding:0 72px}

@@ -43,7 +43,8 @@ h2{font-size:95px;font-weight:620;line-height:1.025}.ink h2 span{color:#879eff}.
 .option:hover:not(:disabled){color:var(--blue);padding-left:10px}.option:last-of-type{border-bottom:1px solid #b4b4b7}.option .mono{font-size:16px}.option.right{color:#096834}.option.wrong{color:#b32b12}.feedback{height:165px;margin-top:21px}.feedback p{font-size:19px!important}.feedback .pill{height:53px;font-size:18px}
 #score{display:flex;gap:10px}#score i{width:50px;height:5px;background:#ccc}.ink .foot{border-color:#ffffff42}
 .finishText{margin-top:133px}.finishText h2{font-size:115px}.finishText .pill{background:white;color:#17181c}.finishText .pill:hover{background:var(--blue);color:white}
-.ticket{position:absolute;right:140px;top:211px;transform:rotate(6deg);background:#eff0fa;color:#151518;width:510px;height:532px;padding:43px;display:flex;flex-direction:column;box-shadow:0 26px 40px #09091255}
+.ticket-stage{position:absolute;right:140px;top:211px;width:510px;height:532px}
+.ticket{position:relative;transform:rotate(6deg);background:#eff0fa;color:#151518;width:510px;height:532px;padding:43px;display:flex;flex-direction:column;box-shadow:0 26px 40px #09091255}
 .ticket .num{color:var(--blue);font-size:99px;letter-spacing:-.08em;padding:11px 0 19px;font-weight:650;border-bottom:2px dashed #12131650}.ticket .lineLink{margin-top:auto}.ticket .lineLink:hover{color:var(--blue)}#question{margin-top:24px;font-size:23px;font-weight:610;letter-spacing:-.035em;line-height:1.37}.ticket:before,.ticket:after{content:'';position:absolute;left:-12px;top:218px;width:24px;height:24px;background:#17181c;border-radius:50%}.ticket:after{left:auto;right:-12px}
 [hidden]{display:none!important}
 .hint{padding:4px 9px;background:#f8f8f6ed;border-radius:18px}
@@ -51,6 +52,13 @@ h2{font-size:95px;font-weight:620;line-height:1.025}.ink h2 span{color:#879eff}.
 #proofText h3{font-size:33px}.steps .katex-display{margin-top:18px}
 #program .notation .katex-display>.katex{text-align:left}
 section:focus{outline:0}
+#pick[aria-busy="true"]{cursor:progress}
+#quiz [tabindex="-1"]:focus-visible{outline:2px solid #214bff;outline-offset:6px;border-radius:4px}
+#quiz .option{line-height:1.35}
+#solid:focus-visible{outline-offset:-20px}
+.ticket .num{line-height:1.27}
+#question{overflow-wrap:anywhere}
+.ticket .lineLink{align-self:flex-start}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 /* Keep the preceding colour behind each diagonal wipe. */
 main{background:linear-gradient(to bottom,var(--paper) 0 1890px,#17181c 1890px 2030px,var(--paper) 2030px 3780px,#1d44f9 3780px 3910px,var(--paper) 3910px 100%)}
